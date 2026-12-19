@@ -266,7 +266,7 @@ Rom 3:14>Ps 10:7|q
 Rom 3:15-17>Isa 59:7-8|q
 Rom 3:18>Ps 36:1|q
 Rom 3:20>Ps 143:2|r
-Rom 3:21>Gen 15:6; Hab 2:4|p|Paul says the Law and the Prophets bear witness. These are the two he quotes in this letter, one from each.
+Rom 3:21>Gen 15:6; Hab 2:4|p|Paul says the Law and the Prophets bear witness. He names no passage here. He quotes both of these elsewhere in this letter, one from the Law and one from the Prophets.
 Rom 4:3>Gen 15:6|q
 Rom 4:6-8>Ps 32:1-2|q
 Rom 4:9-11>Gen 15:6; 17:10-11|p
