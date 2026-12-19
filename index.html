@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Living Word</title>
+<meta name="claude:search" content="An interactive Bible study app by The Kindred House. Read the whole Bible in five public-domain translations, search words, verses and questions, and follow any subject through five collections of Scripture from the Law to Revelation. Includes studies, types and shadows, a connection map, a timeline, Hebrew and Greek words, guided questions and private notes. Ivory, gold and forest green with an engraved tree of life. Also: concordance, cross-reference Bible, topical Bible.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="app.css">
+<script>try{const s=JSON.parse(localStorage.getItem('tlw1')||'{}').set||{};const m=s.mode||'auto',d=document.documentElement,t=d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');d.dataset.mode={auto:t,light:'white',dark:'black',parchment:'parchment'}[m]||t;if(s.only)d.dataset.only='yes'}catch{}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><button class="ib" id="b-back" aria-label="Back" hidden></button><a class="brand" href="#home" id="brand">The Living Word</a><nav class="main" id="nav" aria-label="Main"></nav>
+<a id="b-me" href="#mine" data-n="mine"></a><button class="ib" id="b-search" aria-label="Search"></button><button class="ib" id="b-type" aria-label="Reading settings"></button><button class="ib" id="b-menu" aria-label="Menu"></button></div></header>
+<main id="main">
+<div class="hero" id="hero"><div class="wrap"><div>
+<div class="kh" id="kh"><span class="eb">The Kindred House</span></div>
+<h1>The Living Word</h1><p class="sub">From Genesis to Revelation, behold the testimony of Jesus Christ.</p>
+<form class="find" id="hfind" role="search"><input id="hq" type="search" enterkeyhint="search" autocomplete="off" aria-label="Search Scripture" placeholder="Search a word, verse, theme, symbol, or question..."><button aria-label="Search" id="hgo"></button></form>
+<blockquote id="l2427">Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself.<cite>Luke 24:27, World English Bible</cite></blockquote></div>
+<img class="tree" src="art/tree.svg" width="900" height="1060" alt="Engraving of the tree of life with twelve fruits beside a river"></div></div>
+<div id="view"></div>
+</main>
+<footer id="foot"></footer>
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+<div id="toast" role="status"></div><dialog id="dlg"></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

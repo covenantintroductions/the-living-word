@@ -1,0 +1,76 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "installCommand": "",
+ "buildCommand": "node tools/build_site.mjs",
+ "outputDirectory": "public",
+ "rewrites": [
+  {
+   "source": "/_blob/:id",
+   "destination": "https://jmtbojlxvmkoemfbzmef.supabase.co/storage/v1/object/public/files/:id"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "Content-Security-Policy",
+     "value": "default-src 'self'; script-src 'self' blob: 'sha256-Uhc5J1qsU3e1AG6mOOjga3IfuwBfGPLtnvpsaHfZEBw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data: https://jmtbojlxvmkoemfbzmef.supabase.co wss://jmtbojlxvmkoemfbzmef.supabase.co; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    },
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    },
+    {
+     "key": "Permissions-Policy",
+     "value": "camera=(), microphone=(), geolocation=()"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "DENY"
+    }
+   ]
+  },
+  {
+   "source": "/(data|fonts)/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+   ]
+  },
+  {
+   "source": "/_blob/f95708e7732866133377fe4e29ec0cbd",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/pdf"
+    }
+   ]
+  },
+  {
+   "source": "/_blob/f269931f966d4fac2b4e3ca3a8d61b46",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/pdf"
+    }
+   ]
+  },
+  {
+   "source": "/_blob/42ce7cccb5037d2c2d960cb83899607d",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "image/jpeg"
+    }
+   ]
+  }
+ ]
+}
