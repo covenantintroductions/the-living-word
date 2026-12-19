@@ -7,8 +7,8 @@ export const shadows=[
 ['Manna and the bread of life','Ex 16:4-18','John 6:30-35; 6:48-51',1,`Jesus makes the comparison. The fathers ate and died. Whoever eats the living bread lives forever.`,'lords-table'],
 ['The rock and Christ','Ex 17:1-7; Num 20:7-12','1 Cor 10:1-4; John 7:37-39',1,`Paul writes that the spiritual rock was Christ. The link with John 7 is thematic.`,'holy-spirit'],
 ['The bronze serpent and Christ lifted up','Num 21:4-9','John 3:14-18; 12:32-33',1,`Jesus Himself compares His being lifted up with the serpent in the wilderness.`,'cross-tree'],
-['Jonah and the three days','Jonah 1:17; 2:1-10','Matt 12:38-41; Luke 24:46',1,`Jesus calls it the sign of Jonah.`,'resurrection'],
-["The temple and Christ's body",'Ex 25:8; 1 Kings 8:10-13; 8:27','John 2:18-22; 1:14; Rev 21:22',1,`John explains that Jesus spoke of the temple of His body.`,'indwelling'],
+['Jonah and the three days','Jonah 1:17; 2:1-10','Matt 12:38-41; Luke 11:29-32; 24:46',1,`Jesus calls it the sign of Jonah.`,'resurrection'],
+["The temple and Christ's body",'Ex 25:8; 1 Kings 8:10-13; 8:27','John 2:18-22; 1:14; Matt 12:6; Rev 21:22',1,`John explains that Jesus spoke of the temple of His body.`,'indwelling'],
 ['Stone tablets and hearts','Ex 31:18; Jer 31:31-33; Ezek 36:26-27','2 Cor 3:2-6; Heb 8:8-12',3,`Paul contrasts stone tablets with hearts of flesh, using the language of Ezekiel and Jeremiah.`,'new-covenant ark'],
 ["The earthly priesthood and Christ's priesthood",'Lev 16:11-17; Ex 28:29-30; Gen 14:18-20; Ps 110:4','Heb 4:14-16; 7:11-28; 9:24-28',1,`Hebrews explains this at length: many priests who die, and one who lives forever after the order of Melchizedek.`,'forgiveness'],
 ['Firstfruits and resurrection','Lev 23:9-14','1 Cor 15:20-23',1,`Paul calls the risen Christ the firstfruits of those who are asleep.`,'resurrection'],
@@ -17,7 +17,7 @@ export const shadows=[
 ['The tree of life and its return','Gen 2:9; 3:22-24; Ezek 47:12','Rev 2:7; 22:2; 22:14',4,`The same tree, by name, in the Paradise of God.`,'tree-of-life'],
 ['Scattered sheep and the Good Shepherd','Ezek 34:1-16; 34:23; Zech 13:7','Matt 9:36; 26:31; John 10:11-16',4,`God promises to seek the sheep Himself. Jesus takes up that work and quotes Zechariah of His own death.`,'good-shepherd'],
 ['Sacrificial blood and the blood of the new covenant','Ex 24:6-8; Lev 17:11','Matt 26:27-28; Heb 9:18-22; 10:4; 12:24',1,`Jesus uses Moses' phrase, the blood of the covenant, for His own blood. Hebrews draws out the comparison.`,'new-covenant forgiveness'],
-['The earthly tabernacle and the heavenly sanctuary','Ex 25:9; 25:40; 26:30','Heb 8:1-6; 9:11-12; 9:23-24',1,`Hebrews quotes Exodus 25:40 and calls the earthly tent a copy and shadow of heavenly things.`,'indwelling ark'],
+['The earthly tabernacle and the heavenly sanctuary','Ex 25:9; 25:40; 26:30','Heb 8:1-6; 9:11-12; 9:23-24; Acts 7:44',1,`Hebrews quotes Exodus 25:40 and calls the earthly tent a copy and shadow of heavenly things.`,'indwelling ark'],
 ['Isaac received back','Gen 22:1-14','Heb 11:17-19; Rom 8:32',1,`Hebrews says Abraham received him back from the dead figuratively.`,'resurrection abraham'],
 ['The Day of Atonement and one offering','Lev 16:15-22; 16:34','Heb 9:6-14; 10:1-14; 13:11-13',1,`Once a year with another's blood, and once for all with His own.`,'forgiveness'],
 ['The Sabbath and the rest that remains','Gen 2:2-3; Ps 95:7-11','Heb 4:1-11; Matt 11:28-30; Col 2:16-17',1,`Hebrews links God's seventh-day rest, the land, and a rest still open to the people of God.`,'love-law'],
@@ -29,17 +29,67 @@ export const shadows=[
 ["The key of David's house",'Isa 22:20-22','Rev 3:7-8; Matt 28:18',3,`Eliakim is given the key to open and to shut. Jesus speaks the same words to Philadelphia about Himself.`,'smyrna-philadelphia'],
 ['The ten days and the assembly in Smyrna','Dan 1:8-16; 3:16-28','Rev 2:8-11; James 1:12',4,`Daniel and his friends are tested ten days, and the three refuse to bow. Smyrna is tested ten days and promised the crown of life. The wording is shared, though Revelation does not name Daniel.`,'smyrna-philadelphia'],
 ['The poor and faithful remnant and the assembly in Philadelphia','Zeph 3:12-13; Isa 60:14; 43:4; Mal 3:16-18','Rev 3:8-12',4,`God promised to leave a poor people who trust in His name, and that those who despised Zion would bow at her feet. Jesus gives that promise to a small assembly that kept His word. The link with Isaiah is in the wording. The link with Zephaniah and Malachi is thematic.`,'smyrna-philadelphia zion'],
+['Melchizedek and Christ','Gen 14:18-20; Ps 110:4','Heb 5:5-10; 6:19-7:3; 7:15-17',1,`Hebrews explains him fully. King of righteousness, king of peace, and a priest made like the Son of God. Jesus is a priest forever after the same order.`,'forgiveness'],
+['The prophet like Moses','Deut 18:15-19','Acts 3:22-24; 7:37; John 5:46; 6:14',2,`Moses said God would raise up a prophet like him, and that we must listen to Him. Peter says these days were foretold, and Jesus says Moses wrote about Him.`,'if-you-love-me word'],
+['Moses the servant and Christ the Son','Num 12:6-8','Heb 3:1-6',1,`Hebrews makes the comparison. Moses was faithful in God's house as a servant. Christ is faithful over it as a Son.`,'indwelling word'],
+['David and the Son of David','2 Sam 7:12-16; Ps 16:8-11','Luke 1:32-33; Acts 2:29-32; 13:34-37',2,`Peter and Paul both reason that David died and saw decay, so his words reach beyond himself to the One whom God raised.`,'resurrection good-shepherd'],
+['Solomon and the One greater than Solomon','1 Kings 10:1-9','Matt 12:42',1,`Jesus makes the comparison Himself. A queen came from the ends of the earth to hear Solomon, and someone greater than Solomon is here.`,'word'],
+['Elijah and John the Baptizer','Mal 4:5-6; 2 Kings 1:8','Luke 1:17; Matt 3:4; 11:13-14; 17:10-13; John 1:21',2,`Jesus says John is the Elijah who was to come. John answered that he was not Elijah, and the angel explains it: he came in the spirit and power of Elijah.`,'repentance baptism'],
+['The serpent and the devil','Gen 3:1-5; 3:14-15','Rev 12:9; 20:2; 2 Cor 11:3; Heb 2:14; Rom 16:20',1,`Revelation names the old serpent as the devil and Satan. Hebrews says Jesus died to bring to nothing the one who had the power of death, and Paul says God will crush Satan under our feet.`,'creation false-teachers'],
+['The first marriage and Christ with His assembly','Gen 2:21-24','Eph 5:25-32; Rev 19:7-8',1,`Paul quotes Genesis and says this mystery is great, and that he speaks of Christ and the assembly.`,'last-adam creation'],
+["Abel's blood and the blood of Jesus",'Gen 4:3-10','Heb 11:4; 12:24',1,`Abel's blood cried out from the ground. Hebrews says the blood of Jesus speaks better than that of Abel.`,'forgiveness'],
+['The days of Noah and the coming of the Son of Man','Gen 6:5-13; 7:1; 7:11-12','Matt 24:37-39; Luke 17:26-27; 2 Pet 2:5',1,`Jesus makes the comparison. Life went on as usual until the day Noah entered the ship.`,'repentance'],
+['The day Lot left Sodom and the day the Son of Man is revealed','Gen 19:15-17; 19:24-26','Luke 17:28-33; 2 Pet 2:6-9; Jude 7',1,`Jesus makes the comparison and says to remember Lot's wife. Peter and Jude both call Sodom an example.`,'repentance fire'],
+['Hagar and Sarah, and the two covenants','Gen 16:15; 21:1-3; 21:9-12','Gal 4:21-31',1,`Paul says these things contain an allegory. Hagar is Sinai, and Sarah answers to the Jerusalem above. We are children of promise, as Isaac was.`,'new-covenant zion'],
+['The promised offspring of Abraham and Christ','Gen 12:3; 22:17-18','Gal 3:8; 3:16; 3:29; Acts 3:25-26',1,`Paul says the offspring is Christ, and that those who are Christ's are Abraham's offspring too.`,'abraham grace'],
+['The land of promise and the better country','Gen 12:1-7; 17:8; 23:4','Heb 11:8-16; 13:14',1,`Hebrews says Abraham lived in the land as a stranger, because he looked for a city whose builder is God.`,'abraham zion'],
+['Circumcision and the circumcised heart','Gen 17:10-11; Deut 10:16; 30:6','Rom 2:28-29; 4:11; Col 2:11-13; Phil 3:3',1,`Moses already spoke of the heart. Paul says true circumcision is of the heart, made without hands, in Christ.`,'new-covenant abraham'],
+["Jacob's stairway and the Son of Man",'Gen 28:10-17','John 1:51',3,`Jesus uses the words of Jacob's dream, with the angels ascending and descending on the Son of Man.`,'indwelling'],
+['Israel called out of Egypt and Jesus','Ex 4:22-23; Hos 11:1','Matt 2:13-15',2,`God called Israel His son and brought him out of Egypt. Matthew says Hosea's words were fulfilled in Jesus.`,'last-adam'],
+['The wilderness generation and us','Ex 32:6; Num 14:22-23; 16:41-49; 21:5-6; 25:1-9','1 Cor 10:5-12; Heb 3:12-19',1,`Paul says these things happened as examples and were written for our warning. Hebrews says they could not enter because of unbelief, and calls them disobedient.`,'golden-calf abraham'],
+['The veil of the tabernacle and His flesh','Ex 26:31-33; Lev 16:2','Matt 27:50-51; Heb 6:19-20; 10:19-22',1,`Hebrews says it outright: the veil, that is to say, His flesh. The way in is now open.`,'indwelling cross-tree'],
+["The veil on Moses' face and the unveiled face",'Ex 34:29-35','2 Cor 3:7-18',1,`Paul explains the veil. It still lies on the heart when Moses is read, and it is taken away when someone turns to the Lord.`,'new-covenant holy-spirit'],
+['The ashes of the heifer and a clean conscience','Num 19:1-9; 19:17-19','Heb 9:13-14; 13:11-13',1,`Hebrews names the ashes of a heifer. They cleansed the flesh. How much more will the blood of Christ cleanse the conscience.`,'forgiveness'],
+['Unleavened bread and a new life','Ex 12:15-20; 13:7','1 Cor 5:6-8',1,`Paul says to purge out the old yeast and keep the feast with the unleavened bread of sincerity and truth, because Christ our Passover has been sacrificed.`,'lords-table repentance'],
+['The priests washed and sprinkled, and those who draw near','Ex 29:4; Lev 8:6; 8:30','Heb 10:19-22; 1 Pet 1:2',4,`The priests were washed with water and sprinkled with blood before they served. Hebrews uses the same two pictures for all who draw near, though it does not quote Leviticus here.`,'baptism forgiveness'],
+['A kingdom of priests','Ex 19:5-6','1 Pet 2:5; 2:9; Rev 1:5-6; 5:9-10',3,`What God said to Israel at Sinai, Peter says to those who believe in Jesus, and Revelation says His blood has made it so.`,'indwelling'],
+['Incense and the prayers of the saints','Ex 30:1; 30:7-8; Ps 141:2','Luke 1:9-10; Rev 5:8; 8:3-4',1,`Revelation explains the picture: golden bowls full of incense, which are the prayers of the saints.`,'indwelling'],
+['The lampstand and the assemblies','Ex 25:31-32; 25:37; Zech 4:2-6','Rev 1:12-13; 1:20; 2:1; 2:5',4,`Jesus explains that the lampstands are assemblies, and He walks among them. He does not quote Exodus or Zechariah, but the gold and the number seven answer one another.`,'lampstands oil'],
+['The offerings and the living sacrifice','Lev 1:9; Ps 51:17','Eph 5:2; Rom 12:1; Phil 4:18; Heb 13:15-16; 1 Pet 2:5',3,`Christ gave Himself as a sweet-smelling offering. The apostles use the same words for our bodies, our praise, our doing good and our sharing.`,'love-and-obedience cross-tree'],
+['The feast of weeks and the day of Pentecost','Lev 23:15-21; Deut 16:9-12','Acts 2:1-4; 2:41; James 1:18',5,`Luke tells us the day on which the Spirit was given. He does not explain the two loaves or the firstfruits of this feast. James does call believers a kind of firstfruits.`,'holy-spirit'],
+['The feast of booths and living water','Lev 23:34-36; 23:39-43; Zech 14:8; 14:16','John 7:2; 7:37-39',4,`John says it was this feast, on its last and greatest day, when Jesus cried out about living water, and that He spoke of the Spirit. He does not say more about the feast itself.`,'holy-spirit'],
+['The year of jubilee and the acceptable year of the Lord','Lev 25:8-13; Isa 61:1-2','Luke 4:16-21',4,`Leviticus and Isaiah both proclaim liberty. Jesus reads Isaiah and says it is fulfilled today. Luke does not name the jubilee.`,'holy-spirit forgiveness'],
+['The Branch','Isa 11:1; 11:10; Jer 23:5-6; Zech 3:8-9; 6:11-13','Rom 15:12; Rev 22:16; Heb 8:1',3,`Zechariah says Joshua the high priest and his companions are men who are a sign, and then speaks of the Branch who is priest and king. Paul quotes Isaiah's root of Jesse of Christ, and Jesus calls Himself the root and offspring of David.`,'good-shepherd forgiveness'],
+['The vineyard of Israel and the true vine','Ps 80:8-11; Isa 5:1-7','Matt 21:33-43; John 15:1-6',4,`Isaiah says the vineyard is the house of Israel. Jesus retells that song in His parable, and then calls Himself the true vine.`,'abiding'],
+['Elijah, Elisha and the nations','1 Kings 17:8-16; 2 Kings 5:9-14','Luke 4:24-27',1,`Jesus Himself points to the widow of Sidon and Naaman the Syrian. The prophets were sent to outsiders when their own people would not receive them.`,'grace'],
+['Balaam and Jezebel, and teachers who lead astray','Num 25:1-3; 31:16; 1 Kings 21:25; 2 Kings 9:22','Rev 2:14; 2:20; 2 Pet 2:15; Jude 11',1,`Jesus uses both names for what was being taught in Pergamum and Thyatira. Peter and Jude also warn about Balaam.`,'false-teachers'],
+['The plagues of Egypt and the seven bowls','Ex 7:19-21; 9:8-11; 9:22-26; 10:21-23; 15:1-2','Rev 11:8; 15:2-4; 16:2-4; 16:10; 16:21',4,`Blood, sores, hail and darkness come again, and the song of Moses is sung beside the song of the Lamb. Revelation names Egypt when it speaks of the great city, but it does not name it beside the bowls.`,'mark-beast'],
+['Babylon and Babylon the great','Isa 47:7-9; Jer 50:8; 51:6-9; 51:45','Rev 17:5; 18:2-8',3,`Revelation takes up the words of Isaiah and Jeremiah: the cup, the proud queen, the sudden fall, and the call for His people to come out.`,'mark-beast'],
+['The desolation Daniel spoke of','Dan 9:27; 11:31; 12:11','Matt 24:15-18; Mark 13:14',1,`Jesus names Daniel and tells the reader to understand.`,'mark-beast'],
+['Esau and the birthright','Gen 25:29-34; 27:34-38','Heb 12:15-17',1,`Hebrews holds Esau up as a warning. He sold for one meal what he could not get back.`,'repentance'],
+['The goat that carried sin away','Lev 16:8-10; 16:20-22','Isa 53:6; John 1:29; 1 Pet 2:24; Heb 13:12',5,`Sin was confessed over the goat and it carried it away. Isaiah, John and Peter say the Servant, the Lamb, bore our sins. No New Testament writer names this goat.`,'forgiveness cross-tree'],
+['The loaves of Elisha and the loaves of Jesus','2 Kings 4:42-44','John 6:9-14',4,`Barley loaves, too many people, a servant who doubts, and bread left over. John does not mention Elisha, but the details answer one another.`,'lords-table'],
+['The near kinsman who redeems','Lev 25:47-49; Ruth 2:20; 4:9-10; 4:13-17','Matt 1:5; Heb 2:11-15; Gal 4:4-5',6,`Boaz bought back what was lost, and Matthew lists him in the family line of Jesus. Hebrews says Jesus calls us brothers. No writer calls Boaz a type of Christ.`,'grace'],
+['The cities of refuge','Num 35:9-15; 35:25-28','Heb 6:17-20',6,`The one who fled was safe in the city, and went free at the death of the high priest. Hebrews speaks of those who have fled for refuge, and of Jesus our high priest, but it does not name these cities.`,'forgiveness'],
+['The cloud on Sinai and the cloud on the mountain','Ex 24:15-18; 34:29; Deut 18:15','Matt 17:1-5; Luke 9:28-35; 2 Pet 1:16-18',4,`A mountain, six days, a cloud, a shining face and the voice of God. Moses himself stands there with Elijah, and the Father says to listen to His Son. The Gospels tell it without naming Sinai.`,'word light'],
+['The spring of living waters and the water Jesus gives','Jer 2:13; 17:13; Isa 12:3','John 4:10-14; 7:37-39; Rev 21:6',4,`Yahweh calls Himself the spring of living waters. Jesus says He gives living water, and that whoever drinks it will never thirst.`,'holy-spirit'],
+['David and the holy bread, and the Lord of the Sabbath','1 Sam 21:3-6; Lev 24:5-9; Hos 6:6','Matt 12:1-8; Mark 2:23-28',1,`Jesus points to David when His hungry disciples are accused. He says one greater than the temple is here, and that the Son of Man is Lord of the Sabbath.`,'lying-pen love-law'],
 ];
 // The story the shadows tell, in order: [heading, line, pair numbers]
 export const story=[
-['Why we needed a Savior',"Adam heard God's word and turned from it, and death came to all. Israel was tested and fell. Jesus was tested and obeyed.",[1,13]],
-['God provides the sacrifice',"A son spared, a lamb's blood on the door, a serpent lifted up, a goat that carries sin away. Each one teaches what the death of Christ would do.",[19,2,7,20,17]],
-['He brings His people through','Through the water, and then fed and given drink in the wilderness.',[4,3,5,6]],
-['He comes to dwell in us','From a tent and a chest of gold to the body of Jesus, and then to the hearts of His people.',[18,9,23,10,11]],
-['The One who was promised','The shepherd God said He would send, the brother who was rejected, and the prophet three days in the deep.',[16,22,8]],
+['Why we needed a Savior',"Adam heard God's word and turned from it, and death came to all. Israel was tested and fell. Jesus was tested and obeyed.",[1,36,13,47,46]],
+['God provides the sacrifice',"A son spared, a lamb's blood on the door, a serpent lifted up, a goat that carries sin away. Each one teaches what the death of Christ would do.",[19,2,7,20,68,17,38,50]],
+['He brings His people through','Through the water, and then fed and given drink in the wilderness.',[4,3,5,69,6,73]],
+['The promise to Abraham','One offspring, a better country, and a heart made new.',[42,41,43,44]],
+['He comes to dwell in us','From a tent and a chest of gold to the body of Jesus, and then to the hearts of His people.',[18,9,48,23,10,49,45]],
+['The One who was promised','A prophet like Moses, a King from David, a priest forever, and the shepherd God said He would send.',[31,32,72,30,11,33,74,34,60,16,22,8]],
+['A people who belong to Him','Washed, set apart, and bearing fruit. What God spoke over Israel, the apostles speak over all who are in Jesus.',[37,53,52,54,55,56,51,61,62]],
+['His appointed times','Paul says the feasts and Sabbaths were a shadow of the things to come, but the body is Christ’s.',[12,57,58,59,21]],
 ['Come to Mount Zion','God chose a hill, laid a stone there and promised a King. In Jesus we have come to the city itself.',[24,25,26]],
 ['A faithful people in the fire','Smyrna was poor and Philadelphia had little power. Both kept His word, as the faithful few had done before them.',[28,29,27]],
-['All things restored','The first of the harvest is raised, a rest remains, and the way to the tree of life is open.',[12,21,15,14]]];
+['Warnings written for us','Jesus and His apostles point back to these and ask us to learn from them.',[39,40,67,63,66,64,65]],
+['Pictures the Scriptures leave open','You will often hear these taught as shadows of Christ. The likeness is there to see, but no writer in the Bible calls them that, so we say so plainly.',[70,71]],
+['All things restored','John prepares the way, a rest remains, and the way to the tree of life is open.',[35,15,14]]];
 // Connections: 'source>target|type|evidence|studies|explanation'
 export const connections=`
 Gen 1:1-3>John 1:1-5|Recalls|3|creation word light|John opens his Gospel with the first words of Genesis.
@@ -230,4 +280,28 @@ Isa 22:22>Rev 3:7|Quoted by|3|smyrna-philadelphia|Jesus holds the key of David.
 Dan 1:12-14>Rev 2:10|Shares vocabulary with|4|smyrna-philadelphia|A test of ten days.
 Isa 60:14>Rev 3:9|Recalls|4|smyrna-philadelphia zion|Those who despised God's people will bow at their feet.
 Isa 44:6>Rev 2:8|Recalls|4|smyrna-philadelphia|The First and the Last.
-Rev 3:12>Rev 21:2|Develops|4|smyrna-philadelphia zion|The name of the new Jerusalem is promised, and then the city comes down.`.trim().split('\n').map((l,i)=>{const[r,type,ev,st,x]=l.split('|');const[a,b]=r.split('>');return{id:'c'+(i+1),a,b,type,ev:+ev,st:st.split(' '),x,review:'Editorial draft, not yet reviewed',src:'The Kindred House'}});
+Rev 3:12>Rev 21:2|Develops|4|smyrna-philadelphia zion|The name of the new Jerusalem is promised, and then the city comes down.
+Ps 2:1-2>Acts 4:25-27|Fulfilled in|2|cross-tree|The believers say Herod, Pilate, the nations and Israel gathered against Jesus.
+Ps 2:7>Acts 13:33|Fulfilled in|2|resurrection|Paul applies the second psalm to God raising up Jesus.
+Ps 8:4-6>Heb 2:6-9|Quoted by|3|last-adam|Hebrews sees the son of man in Jesus, made a little lower than the angels and then crowned.
+Ps 22:22>Heb 2:12|Quoted by|3|cross-tree|Hebrews places these words on the lips of Jesus.
+Ps 31:5>Luke 23:46|Quoted by|3|cross-tree|Jesus prays these words as He dies.
+Ps 34:20>John 19:36|Recalls|4|cross-tree|Not one bone broken. John does not say whether he means this psalm or the Passover lamb.
+Ps 41:9>John 13:18|Fulfilled in|2|lords-table|Jesus says it of the one who ate His bread and betrayed Him.
+Ps 45:6-7>Heb 1:8-9|Quoted by|3|word|Hebrews says this is spoken of the Son.
+Ps 68:18>Eph 4:8|Quoted by|3|holy-spirit|Paul applies it to Christ ascending and giving gifts.
+Ps 69:4>John 15:25|Fulfilled in|2|cross-tree|They hated me without a cause. The same words stand in Psalm 35:19.
+Ps 69:9>John 2:17|Quoted by|3|indwelling|The disciples remember it when Jesus clears the temple.
+Ps 69:21>John 19:28-29|Recalls|4|cross-tree|Vinegar for thirst. John says Scripture was fulfilled without quoting the verse.
+Ps 78:2>Matt 13:35|Fulfilled in|2|word|Matthew says it of the parables of Jesus.
+Ps 110:1>Acts 2:34-35|Quoted by|3|resurrection|Peter says David spoke of Another, seated at God's right hand.
+Ps 118:26>Matt 21:9|Quoted by|3|good-shepherd|The crowds greet Jesus with the words of the psalm.
+Isa 11:10>Rom 15:12|Quoted by|3|good-shepherd|The root of Jesse, in whom the nations hope.
+Isa 45:23>Phil 2:10-11|Recalls|3|word|What Yahweh says of Himself, Paul says of Jesus, to the glory of the Father.
+Isa 53:1>John 12:38|Fulfilled in|2|word|John says it of those who saw His signs and did not believe.
+Isa 55:3>Acts 13:34|Quoted by|3|resurrection|The sure blessings of David, given in the risen Jesus.
+Isa 59:20>Rom 11:26|Quoted by|3|zion|The Redeemer and Zion.
+Hos 2:23>Rom 9:25|Quoted by|3|grace|Paul says it of those God called from the nations as well.
+Amos 9:11-12>Acts 15:15-17|Quoted by|3|grace|James says the prophets agree that the nations are called by His name.
+Hag 2:6>Heb 12:26-27|Quoted by|3|zion|Once more God will shake heaven and earth.
+Zech 11:12-13>Matt 27:9-10|Fulfilled in|2|cross-tree|Thirty pieces of silver and the potter. Matthew names Jeremiah, and the closest words are in Zechariah.`.trim().split('\n').map((l,i)=>{const[r,type,ev,st,x]=l.split('|');const[a,b]=r.split('>');return{id:'c'+(i+1),a,b,type,ev:+ev,st:st.split(' '),x,review:'Editorial draft, not yet reviewed',src:'The Kindred House'}});
