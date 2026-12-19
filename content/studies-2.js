@@ -133,8 +133,8 @@ tension:[['Ex 32:5','Aaron says "a feast to Yahweh", so the sin may have been wo
 concl:`The episode shows leadership yielding to demand, sincere religious language covering disobedience, and an intercessor standing between.`,
 thread:['The people ask, Aaron yields, and Moses stands in the breach.','Jeroboam copies the calf, and the prophets mock what craftsmen made.','','Stephen and Paul retell it as a warning to their own hearers.',''],
 words:'H5695 H4541 G1497',rel:'false-teachers lying-pen before-sinai'},
-{id:'lying-pen',t:'The Lying Pen',s:"Have religious authorities misrepresented God's word?",icon:'pen',cat:'p',syn:'lying pen scribes jeremiah 8 corrupt text sacrifices commanded egypt tradition elders pharisees torah book of the law stone',
-sum:`Jeremiah says the false pen of the scribes has worked falsely. The verse has to be read in its own chapter, and beside what Jeremiah and Jesus say elsewhere.`,
+{id:'lying-pen',t:'The Pen of the Scribes',s:"Have religious authorities misrepresented God's word?",icon:'pen',cat:'p',syn:'lying pen scribes jeremiah 8 corrupt text sacrifices commanded egypt tradition elders pharisees torah book of the law stone',
+sum:`God's word is true and cannot fail. This study is about what people do with it. Jeremiah says the false pen of the scribes has worked falsely. The verse has to be read in its own chapter, and beside what Jeremiah and Jesus say elsewhere.`,
 sec:[
 ['Jeremiah 8 in context',1,'Jer 8:4-12',`The people say, "We are wise, and Yahweh's law is with us." Jeremiah answers that the pen of the scribes has made it a lie. Verse 9 gives the cause: they have rejected Yahweh's word.`],
 ['What did the pen do?',7,'Jer 8:8-9; Deut 4:2; 12:32; Jer 36:20-26',`Jeremiah does not say which writing he means, and he names no passage as added. He gives the cause himself: they have rejected Yahweh's word. He still calls the people to walk in God's law (Jeremiah 26:4).`],

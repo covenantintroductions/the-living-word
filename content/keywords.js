@@ -42,6 +42,20 @@ t10: damnation, predestined to hell, made for hell, god made people for hell, go
 t11: spirit not scripture, dont need the bible, i dont need the bible, no need for the bible, the spirit told me, god told me, god spoke to me, led by the spirit, hearing from god, hear gods voice, anointing teaches, no one needs to teach you, letter kills, sola scriptura, scripture alone, bible alone, tradition, traditions, sacred tradition, oral tradition, church fathers, inner light, dreams and visions, is the bible true, is the bible corrupted, bible corrupted, who wrote the bible, can i trust the bible, king james only, kjv only, kjvo, bible translation, apocrypha, lost books, book of enoch, enoch, gnostic, gnosticism, gospel of thomas
 t12: church building, church is a building, what is the church, what is church, ekklesia, go to church, going to church, do i have to go to church, i dont need church, church attendance, house church, house churches, home church, megachurch, online church, assembly, gathering, forsake not the assembling, steeple, pews, church membership, temple, fellowship
 t13: sinners prayer, the sinners prayer, accept jesus, accept jesus into your heart, ask jesus into your heart, jesus into my heart, invite jesus into your heart, altar call, repeat after me, pray the prayer, decision for christ, how to be saved, how do i get saved, how do i become a christian, what must i do to be saved, get saved, conversion, romans road, confess with your mouth
+guard-word: infallible, inerrant, is the bible infallible, is the bible true, can we trust the bible, authority of scripture, word of god
+guard-test: how to test a teaching, how to test teachings, test the spirits, discernment, how to study the bible, bereans
+guard-voice: obey god, listen to god, hearing gods voice, good intentions, uzzah
+guard-tradition: tradition, traditions, human traditions, traditions of men, apostolic tradition, church tradition
+guard-books: christian books, commentaries, theology books, study bible, systematic theology
+guard-quiet: gray areas, grey areas, gray area, bible is silent, disputable matters
+guard-saved: what must i do to be saved, how to be saved, how do i get saved, winning souls, saving souls, plan of salvation
+guard-disciple: discipleship, disciple, make disciples, how to make disciples, great commission
+guard-milk: new believer, new believers, new christian, baby christian, milk of the word, spiritual milk, basics of faith
+guard-shepherds: elders, pastors, overseers, bishops, qualifications of elders, spiritual abuse
+guard-everyone: every believer, role of believers, body of christ
+guard-wolves: heresy, heresies, heretic, how to correct someone, church discipline
+guard-assembly: house church, house churches, home church, gathering in homes
+guard-begin: where do i start reading the bible, where to start in the bible, small group, bible study group
 s:holy-spirit: holy spirit, the holy spirit, who is the holy spirit, spirit of god, grieve the spirit, comforter, helper, fruit of the spirit
 s:mark-beast: mark of the beast, the beast, 666, antichrist, the antichrist, microchip, chip, digital id, digital currency, vaccine, one world government, new world order, babylon, buy or sell
 s:seal: seal of god, name on the forehead, sealed with the spirit, phylacteries
@@ -49,7 +63,7 @@ s:lords-table: communion, lords supper, the lords supper, eucharist, transubstan
 s:resurrection: resurrection, soul sleep, are the dead asleep, dead in christ, new body, resurrection body, heaven, do we go to heaven when we die, cremation
 s:love-law: love, love your neighbor, golden rule, law of christ, greatest commandment, social justice, the poor, widows, orphans, widow and orphan, afflicted
 s:false-teachers: false teacher, false teachers, false teaching, false doctrine, wolves, wolves in sheeps clothing, deception, deceived, how to spot a false teacher, itching ears, heresy, heretic, discernment, test the spirits
-s:lying-pen: lying pen, scribes, jeremiah 8:8, changed the bible, has the bible been changed, sacrifices added
+s:lying-pen: lying pen, pen of the scribes, scribes, jeremiah 8:8, changed the bible, has the bible been changed, sacrifices added
 s:golden-calf: golden calf, pagan, paganism, pagan holidays, syncretism, strange fire, worship music, worship
 s:cross-tree: cross, the cross, crucifixion, stake, torture stake, atonement, penal substitution, why did jesus die, blood of jesus, the blood
 s:creation: creation, evolution, big bang, dinosaurs, age of the earth, young earth, old earth, six days, adam and eve, genesis, flat earth, gap theory, nephilim, giants

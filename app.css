@@ -127,3 +127,6 @@ dialog{border:1px solid var(--gold);background:var(--bg);color:var(--ink);paddin
 .acc{display:grid;gap:12px;max-width:24rem;margin:0 auto}.acc>.btn{justify-content:center;min-height:50px}.acc form{border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
 
 .ct{font:500 .72rem/1.5 var(--sans);color:var(--gray);white-space:normal}.ct a{color:var(--goldt);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;padding:6px 2px;margin:-6px -2px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.gp{margin:0 0 18px}.gr{margin:0 0 26px}.gs{display:block;font:400 1rem/1.5 var(--read);color:var(--gray);margin-top:4px}:root[data-only=yes] .gs{display:none}
+.gc>p{font:400 1.14rem/1.6 var(--read);margin:0 0 .9em}

@@ -91,7 +91,7 @@ export const shepherds=[
 ['Ahab, Jezebel, and false prophets','1 Kings 18:17-40; 22:5-28','Four hundred say yes to the king. One tells the truth and is put in prison.','dipo'],
 ['Visions of their own hearts','Jer 14:13-16; 23:16-32; Ezek 13:1-16','They say "Yahweh says" when He has not spoken.','dei'],
 ['Priests who do not distinguish holy from unholy','Ezek 22:23-31; 44:23; Zeph 3:4','They do violence to the law and hide their eyes.','bhn'],
-['The lying pen of the scribes','Jer 8:4-12','They claim wisdom while rejecting the word.','abfc'],
+['The false pen of the scribes','Jer 8:4-12','They claim wisdom while rejecting the word.','abfc'],
 ['Shepherds feeding themselves','Ezek 34:1-10; Isa 56:9-12; Jer 50:6','The weak are not strengthened and the lost are not sought.','kqn'],
 ['Merchants and religious exploitation','Amos 8:4-6; Mic 3:9-12; Jer 7:8-11','Priests teach for a price, and prophets divine for money.','kh'],
 ['The corruption condemned by Malachi','Mal 1:6-14; 2:1-9','Blemished offerings, and instruction that causes many to stumble.','kbq'],
@@ -134,7 +134,7 @@ s:['Killing while believing they serve God','John 16:1-4; Isa 66:5; Acts 26:9-11
 };
 // The Lying Pen: [question, refs, examination, evidence]
 export const lyingPen=[
-['What did Jeremiah mean by the lying pen of the scribes?','Jer 8:4-12; 2:8; 18:18','The accused say they have Yahweh\'s law. Jeremiah says the scribes\' pen has worked falsely and that they have rejected Yahweh\'s word. He does not say which writing he means. The verses around it say they rejected the word and said "Peace" when there was no peace.',7],
+['What did Jeremiah mean by the false pen of the scribes?','Jer 8:4-12; 2:8; 18:18','The accused say they have Yahweh\'s law. Jeremiah says the scribes\' pen has worked falsely and that they have rejected Yahweh\'s word. He does not say which writing he means. The verses around it say they rejected the word and said "Peace" when there was no peace.',7],
 ['What did God command when He brought Israel out of Egypt?','Ex 15:25-26; 19:3-6; 20:1-21; Jer 7:22-23; 11:3-4','The first words at Marah and Sinai are a call to listen to His voice and keep His covenant. Passover had been commanded on the night of leaving.',1],
 ['Why does Jeremiah 7 emphasize obedience over sacrifice?','Jer 7:1-15; 7:21-28','The hearers steal, murder and follow Baal, then stand in the temple and say they are safe. Offerings had become a hiding place.',1],
 ['What did the prophets mean when they rejected sacrifices?','Isa 1:11-17; Hos 6:6; Amos 5:21-24; Mic 6:6-8; Ps 51:16-19','Each passage names injustice or disloyalty as the reason. Psalm 51 ends with sacrifices that God delights in.',1],
