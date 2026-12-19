@@ -125,3 +125,5 @@ dialog{border:1px solid var(--gold);background:var(--bg);color:var(--ink);paddin
 @media(min-width:960px) and (max-width:1439px){#b-me span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#b-me{padding:0 12px}}header.top nav a{white-space:nowrap}
 .dta{font:400 1.2rem/1.65 var(--read);min-height:220px;padding:16px 18px;background:var(--card);border-color:var(--gold)}
 .acc{display:grid;gap:12px;max-width:24rem;margin:0 auto}.acc>.btn{justify-content:center;min-height:50px}.acc form{border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+
+.ct{font:500 .72rem/1.5 var(--sans);color:var(--gray);white-space:normal}.ct a{color:var(--goldt);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;padding:6px 2px;margin:-6px -2px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
